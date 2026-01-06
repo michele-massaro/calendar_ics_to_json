@@ -79,4 +79,4 @@ The script maps common Windows timezone IDs (e.g., `W. Europe Standard Time`) to
 
 ## License
 
-This project currently has no explicit license. Add one if you plan to distribute the tool publicly.
+This project is released under the MIT License. See [LICENSE](LICENSE) for the full text.
